@@ -1,0 +1,16 @@
+
+# Dependencies and builds
+node_modules/
+frontend/node_modules/
+frontend/dist/
+backend/node_modules/
+backend/.aws-sam/
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+samconfig.toml
+
+# Logs
+*.log
