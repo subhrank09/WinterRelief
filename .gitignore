@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+backend/.aws-sam/
+backend/samconfig.toml
+frontend/.env
